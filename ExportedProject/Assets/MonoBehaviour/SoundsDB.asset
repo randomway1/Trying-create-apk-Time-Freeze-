@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a76a514ed628277950caa3ed00464c7, type: 3}
+  m_Name: SoundsDB
+  m_EditorClassIdentifier:
+  Sounds:
+  - Name: Insert
+    Sound: {fileID: 8300000, guid: 28832b4b919e89e4b878455b7ac9ec4d, type: 3}
+    Volume: 1.4
+  - Name: Slap
+    Sound: {fileID: 8300000, guid: 2d0978a0dff7a1b42b7aa895fa3f72a3, type: 3}
+    Volume: 0.51
+  - Name: GropeSmall
+    Sound: {fileID: 8300000, guid: 29735fe6c7034144fb4e43c1318499ec, type: 3}
+    Volume: 1.5
+  - Name: GropeLarge
+    Sound: {fileID: 8300000, guid: 984653af17f2904478a9323df0ce34d1, type: 3}
+    Volume: 0.91
+  - Name: Interact
+    Sound: {fileID: 8300000, guid: b8809b8a985f1124fb086d4ad3fbe633, type: 3}
+    Volume: 0.79
+  - Name: UIClick
+    Sound: {fileID: 8300000, guid: dfa1c4ad2ef45ee40a56cb87fd37af53, type: 3}
+    Volume: 0.9
+  - Name: PickUp
+    Sound: {fileID: 8300000, guid: cd4df7393a8cc7e4982dbe8001123505, type: 3}
+    Volume: 0.6
+  - Name: Focus
+    Sound: {fileID: 8300000, guid: 02996e2742a6692408afd999c1e1a30e, type: 3}
+    Volume: 0.4
+  - Name: Photo
+    Sound: {fileID: 8300000, guid: 18f94dc4f1ec1df4ea9e616f729ad375, type: 3}
+    Volume: 1
+  - Name: Print
+    Sound: {fileID: 8300000, guid: 5f3a044f48cb4e24f82430f06898cd38, type: 3}
+    Volume: 1
+  RandomizedSounds:
+  - Name: Rub
+    Sounds:
+    - {fileID: 8300000, guid: 88c9e26f9f4e2464cbaa69ca9ded06bd, type: 3}
+    - {fileID: 8300000, guid: 8fb673f7a54a1c54cb90a93e03076c9d, type: 3}
+    Volume: 0.6
+  - Name: Slow
+    Sounds:
+    - {fileID: 8300000, guid: 88c9e26f9f4e2464cbaa69ca9ded06bd, type: 3}
+    - {fileID: 8300000, guid: 8fb673f7a54a1c54cb90a93e03076c9d, type: 3}
+    Volume: 0.8
+  - Name: Hard
+    Sounds:
+    - {fileID: 8300000, guid: d3af8e46cf0762a4fb9816c71ff2f181, type: 3}
+    - {fileID: 8300000, guid: 0c7a00793250d1940bdd021d1d652e95, type: 3}
+    - {fileID: 8300000, guid: 4e09e122bfb3b5e499325967d2e07a90, type: 3}
+    - {fileID: 8300000, guid: 9b624036678035f42bf6f6679d998bc9, type: 3}
+    Volume: 0.8
+  - Name: Cum
+    Sounds:
+    - {fileID: 8300000, guid: 443265c5f0d4ab243bc5ba90b5297ed1, type: 3}
+    - {fileID: 8300000, guid: 28832b4b919e89e4b878455b7ac9ec4d, type: 3}
+    - {fileID: 8300000, guid: 88c9e26f9f4e2464cbaa69ca9ded06bd, type: 3}
+    - {fileID: 8300000, guid: 8fb673f7a54a1c54cb90a93e03076c9d, type: 3}
+    Volume: 1.2
+  - Name: Clothes
+    Sounds:
+    - {fileID: 8300000, guid: b61d9aa5fe44aef4091839deaa0254b7, type: 3}
+    - {fileID: 8300000, guid: 6e29aba7921a038498845ddab50a4907, type: 3}
+    Volume: 0.5

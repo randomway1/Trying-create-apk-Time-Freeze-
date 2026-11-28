@@ -1,0 +1,305 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 11
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Body.105
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 60
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 20
+    localAABB:
+      m_Center: {x: -0.0007499121, y: 1.4820149, z: 0.10648469}
+      m_Extent: {x: 0.0975257, y: 0.06018275, z: 0.033463873}
+  m_Shapes:
+    vertices:
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.04275617, y: -0.08394797, z: 0.015928566}
+      tangent: {x: -0.008429885, y: -0.00967145, z: 0.046979055}
+      index: 1
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.02283743, y: -0.103663936, z: -0.007069826}
+      tangent: {x: 0.011638641, y: 0.0045618378, z: -0.020875901}
+      index: 2
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.059107065, y: -0.041317374, z: -0.021252036}
+      tangent: {x: 0.03156376, y: -0.017346626, z: -0.05052972}
+      index: 3
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.007784784, y: -0.052831016, z: 0.006090343}
+      tangent: {x: -0.006988585, y: -0.001558488, z: 0.007092595}
+      index: 5
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.05332932, y: -0.0034102947, z: -0.02653879}
+      tangent: {x: 0.026127756, y: 0.0058531533, z: -0.053204447}
+      index: 7
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.04040216, y: -0.005673349, z: 0.0054653287}
+      tangent: {x: -0.005776882, y: -0.0020246962, z: 0.04027337}
+      index: 8
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.040402643, y: -0.005673278, z: 0.0054653287}
+      tangent: {x: -0.005776882, y: 0.0020247265, z: -0.040273882}
+      index: 11
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.042756587, y: -0.08394809, z: 0.015928686}
+      tangent: {x: -0.008430004, y: 0.009671408, z: -0.046979457}
+      index: 12
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.053329438, y: -0.0034102947, z: -0.02653879}
+      tangent: {x: 0.026127875, y: -0.005853162, z: 0.053204596}
+      index: 13
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.02283749, y: -0.10366401, z: -0.0070698857}
+      tangent: {x: 0.011638761, y: -0.0045618373, z: 0.02087593}
+      index: 14
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.059106916, y: -0.04131764, z: -0.021251798}
+      tangent: {x: 0.03156364, y: 0.017346524, z: 0.0505296}
+      index: 17
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.0077846646, y: -0.052830987, z: 0.0060902834}
+      tangent: {x: -0.0069885254, y: 0.0015584831, z: -0.007092476}
+      index: 18
+    - vertex: {x: -0.00063213706, y: 0.00088882446, z: -0.018885046}
+      normal: {x: -0.0051463842, y: -0.4297424, z: 0.118615806}
+      tangent: {x: -0.037811637, y: -0.14404745, z: 0.09473558}
+      index: 0
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.032261744, y: -0.19606265, z: 0.0018924475}
+      tangent: {x: 0.0056561828, y: -0.030542504, z: -0.027640209}
+      index: 1
+    - vertex: {x: -0.013212521, y: 8.904934E-05, z: -0.009425059}
+      normal: {x: 0.0020329058, y: -0.17566389, z: 0.003454268}
+      tangent: {x: -0.0011207461, y: -0.0032482864, z: 0.0021137}
+      index: 2
+    - vertex: {x: 0.0006779209, y: 0.00050091743, z: -0.012476869}
+      normal: {x: 0.004042387, y: -0.3247487, z: 0.06525552}
+      tangent: {x: -0.016754508, y: 0.005253298, z: 0.03011769}
+      index: 3
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.052578688, y: -0.16109034, z: 0.061545253}
+      tangent: {x: -0.05680883, y: -0.003650955, z: 0.05905634}
+      index: 4
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.01075989, y: -0.093034856, z: -0.016388237}
+      tangent: {x: 0.013631761, y: -0.003888544, z: -0.013461351}
+      index: 5
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.046345472, y: -0.0027176589, z: -0.0476951}
+      tangent: {x: 0.04838562, y: -0.009448759, z: -0.047589183}
+      index: 6
+    - vertex: {x: -0.013150834, y: 0.000890255, z: -0.007683933}
+      normal: {x: -0.05265358, y: -0.007800579, z: -0.02665925}
+      tangent: {x: 0.026117086, y: 0.0011147346, z: -0.053208232}
+      index: 7
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.060460955, y: -0.021197349, z: -0.013275087}
+      tangent: {x: 0.011822164, y: 0.009773031, z: -0.060234293}
+      index: 8
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.06046045, y: -0.021197286, z: -0.013275087}
+      tangent: {x: 0.011822164, y: -0.009773001, z: 0.060233757}
+      index: 11
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.032261327, y: -0.19606279, z: 0.0018925667}
+      tangent: {x: 0.0056560636, y: 0.030542478, z: 0.027639821}
+      index: 12
+    - vertex: {x: 0.013150834, y: 0.000890255, z: -0.007683933}
+      normal: {x: 0.0526537, y: -0.0078005865, z: -0.02665925}
+      tangent: {x: 0.026117206, y: -0.0011147663, z: 0.05320838}
+      index: 13
+    - vertex: {x: 0.013212521, y: 8.904934E-05, z: -0.009425059}
+      normal: {x: -0.0020329058, y: -0.175664, z: 0.003454268}
+      tangent: {x: -0.0011207461, y: 0.0032482925, z: -0.0021137}
+      index: 14
+    - vertex: {x: 0.00063213706, y: 0.00088882446, z: -0.018885046}
+      normal: {x: 0.0051462054, y: -0.42974278, z: 0.118616104}
+      tangent: {x: -0.037811756, y: 0.14404736, z: -0.094735935}
+      index: 15
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.04634559, y: -0.0027176365, z: -0.04769528}
+      tangent: {x: 0.04838574, y: 0.009448736, z: 0.04758948}
+      index: 16
+    - vertex: {x: -0.0006779209, y: 0.00050091743, z: -0.012476869}
+      normal: {x: -0.004042536, y: -0.324749, z: 0.06525576}
+      tangent: {x: -0.016754627, y: -0.005253398, z: -0.03011775}
+      index: 17
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: 0.01075995, y: -0.093034856, z: -0.016388237}
+      tangent: {x: 0.013631821, y: 0.003888536, z: 0.013461411}
+      index: 18
+    - vertex: {x: 0, y: 0, z: 0}
+      normal: {x: -0.052578807, y: -0.16109037, z: 0.061545312}
+      tangent: {x: -0.05680889, y: 0.0036508976, z: -0.05905652}
+      index: 19
+    shapes:
+    - firstVertex: 0
+      vertexCount: 12
+      hasNormals: 1
+      hasTangents: 1
+    - firstVertex: 12
+      vertexCount: 18
+      hasNormals: 1
+      hasTangents: 1
+    channels:
+    - name: Key 2
+      nameHash: 3817521033
+      frameIndex: 0
+      frameCount: 1
+    - name: Key 2.001
+      nameHash: 1835423703
+      frameIndex: 1
+      frameCount: 1
+    fullWeights:
+    - 100
+    - 100
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data:
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 00000100020000000200030002000400030002000500040002000600050002000700060001000700020001000800070009000800010009000a00080009000b000a0009000c000b000c000d000b000c000e000d000f000e000c000e0010000d000f0011000e000e00120010000e00110013000e0013001200
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 20
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    - stream: 1
+      offset: 0
+      format: 2
+      dimension: 4
+    - stream: 1
+      offset: 4
+      format: 0
+      dimension: 2
+    - stream: 1
+      offset: 12
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 1
+      offset: 20
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 1360
+    _typelessdata: 59c840bcd9a0b73fad4e0f3eae6e60be1998f03efce55a3ff0c86fbf2d81133e5a74a3be000080bf98c112bc121cba3fe398f73de67043be5adf103e9bab783f45f37abf1ecfc63c39da48be000080bfbdd958bd8e76ba3ff012f03d6b25f3be64eecb3d16d85f3ffb0361bf787b95bb1327f4be000080bfb7b34abd3babb63fa749003ed00bf3be658aa73ea82a513f6a955dbfdc23acbbd83200bf000080bf7962b8bd99feb53f9774ae3d641e37bfdbdd043ed6c82f3fb21b31bff730e73bc3d638bf000080bf896bc2bd6b00ba3ff08b953d037d34bf3f8eaa3b3f8b353f968a35bff1d67e3b397e34bf000080bfb944c9bd0f5cc53f74deb03d88c02fbfde87d6bd1f32383f3d6b39bf95db3e3c287c30bf000080bfb4b667bd0f59c53f22f0fa3d5cfad2becc86b8bdb51c683f9a0c69bf491c92baefe2d3be000080bf828892bc725bc53f8cd2003e2cc525be3e945ebd6d3d7c3f63997cbf50ca9fbb1a4826be000080bfcb9544ba9c79ba3f8a7c013ea2910535491532bd07c27f3f000080bf0000000000000000000080bfcb9544babc66c53fbadc013e91120535491532bd07c27f3f000080bf0000000000000000000080bf263f863c725bc53f8cd2003e4ec5253e51945ebd6d3d7c3f63997cbf2dca9f3b3e48263e000080bfbd5df43b121cba3fe398f73d0271433e64df103e99ab783f43f37abf0fcfc6bc53da483e000080bf0692613d0f59c53f22f0fa3d58fad23ecb86b8bdb51c683f9c0c69bf5a1d923aeae2d33e000080bf0fb5523d8e76ba3ff012f03d6b25f33e71eecb3d16d85f3ffb0361bf777b953b1327f43e000080bf9e35283cd9a0b73fad4e0f3eba6e603e2698f03ef7e55a3feec86fbf278113be6674a33e000080bf6232c63d0f5cc53f74deb03d86c02f3fe187d6bd2232383f3f6b39bf7cdb3ebc237c303f000080bf098f443d3babb63fa749003ed50bf33e6e8aa73ea42a513f68955dbfb224ac3bda32003f000080bf3259bf3d6b00ba3ff08b953d037d343f1c8eaa3b3f8b353f968a35bfcfd67ebb397e343f000080bf2250b53d99feb53f9774ae3d671e373fd9dd043ed3c82f3faf1b31bf7c30e7bbc7d6383f000080bfffffffffd1520e3e0c51373f00000000000000000000000000000000ffffffff27240a3e718e423f00000000000000000000000000000000ffffffff93a74f3edc49443f00000000000000000000000000000000ffffffff3d933a3ead86323f00000000000000000000000000000000ffffffff4fac6c3e32052f3f00000000000000000000000000000000ffffffffd7a0723e270b423f00000000000000000000000000000000ffffffff39b1763ec8f6773f00000000000000000000000000000000ffffffff5dfd533e0a73783f00000000000000000000000000000000ffffffff85fe143edcf3773f00000000000000000000000000000000ffffffffa52a003e7d4a443f00000000000000000000000000000000ffffffffa52a003e7429783f00000000000000000000000000000000ffffffff8aadd63ddcf3773f00000000000000000000000000000000ffffffff4662ec3d718e423f00000000000000000000000000000000ffffffffa45f313d0a73783f00000000000000000000000000000000ffffffffbcb6423ddc49443f00000000000000000000000000000000ffffffffde04e43d0c51373f00000000000000000000000000000000ffffffff10411a3cc8f6773f00000000000000000000000000000000ffffffff12848b3dad86323f00000000000000000000000000000000ffffffffb0465b3c270b423f00000000000000000000000000000000ffffffffb8479d3c32052f3f00000000000000000000000000000000
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: -0.0007499121, y: 1.4822514, z: 0.10648469}
+    m_Extent: {x: 0.0975257, y: 0.0604192, z: 0.033463873}
+  m_MeshUsageFlags: 1
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh:
+  m_BakedTriangleCollisionMesh:
+  m_MeshMetrics[0]: 0.7188066
+  m_MeshMetrics[1]: 1
+  m_MeshOptimizationFlags: -1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path:

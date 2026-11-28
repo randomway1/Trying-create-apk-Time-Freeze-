@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Blonde
+  m_Controller: {fileID: 9100000, guid: 0328ee57abc04304ba50df6784b83b62, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 27f6916628a6c1f468c4b92a0d47459c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 485eb69b5d55eeb48bc0dfe441ea6a69, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5a44e846f1b2222408a47cb1588f6eeb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a6c6742229f66bc45a20f4d1f9f03220, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a22dee56fa3a7314db2ae73f79f79d63, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 943ab58ad7007314a83107ef2c9eb209, type: 2}

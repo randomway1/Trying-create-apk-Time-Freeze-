@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -725774682, guid: 3443de304f7fcb5b983b6b15f1bbfadf, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier:
+  EnemySpawner:
+    SpeedMin: 30
+    SpeedMax: 100
+    AccuracyMin: 0
+    AccuracyMax: 1
+    NumEnemiesIncreaseRate: 0.06
+    NumEnemiesStartAmount: 1.5
+    MinDelayBetweenSpawns: 0.3
+  GameRestartHandler:
+    RestartDelay: 3
+  GameInstaller:
+    EnemyFacadePrefab: {fileID: 1709254077376921, guid: 556402f0d20ed1a4586908af7b1a9a6f, type: 2}
+    BulletPrefab: {fileID: 1709254077376921, guid: bb6e2c0d185e2fd4ebb4a3685208dc48, type: 2}
+    ExplosionPrefab: {fileID: 1709254077376921, guid: 4627104a4570b974bb3025dbf0649cad, type: 2}
+  Player:
+    PlayerMoveHandler:
+      BoundaryBuffer: 4
+      BoundaryAdjustForce: 70
+      MoveSpeed: 250
+      SlowDownSpeed: 0.2
+    PlayerShootHandler:
+      Laser: {fileID: 8300000, guid: 0b07c47a40147f8408aaa9bffca4719e, type: 3}
+      LaserVolume: 0.7
+      BulletLifetime: 1
+      BulletSpeed: 130
+      MaxShootInterval: 0.15
+      BulletOffsetDistance: 2
+    PlayerCollisionHandler:
+      HealthLoss: 15
+      HitForce: 1000
+      HitSound: {fileID: 8300000, guid: afad159091bfdbd439d60d8894f06d55, type: 3}
+      HitSoundVolume: 1
+    PlayerHealthWatcher:
+      DeathSound: {fileID: 8300000, guid: 68a549f3d90b22e4392fb57a74f59f6d, type: 3}
+      DeathSoundVolume: 1
+  Enemy:
+    DefaultSettings:
+      Accuracy: 1
+      Speed: 25
+    EnemyStateIdle:
+      Amplitude: 0.5
+      Frequency: 4
+    EnemyRotationHandler:
+      TurnSpeed: 10
+    EnemyStateFollow:
+      StrafeMultiplier: 0.5
+      StrafeChangeInterval: 0.8
+      TeleportNewDistance: 40
+    EnemyStateAttack:
+      ShootSound: {fileID: 8300000, guid: a3856d92c922ff6419f8772f97d65d2d, type: 3}
+      ShootSoundVolume: 0.8
+      BulletLifetime: 5
+      BulletSpeed: 30
+      BulletOffsetDistance: 2
+      ShootInterval: 0.4
+      ErrorRangeTheta: 30
+      AttackRangeBuffer: 8
+      StrafeMultiplier: 0.5
+      StrafeChangeInterval: 0.8
+    EnemyHealthWatcher:
+      DeathSound: {fileID: 8300000, guid: 68a549f3d90b22e4392fb57a74f59f6d, type: 3}
+      DeathSoundVolume: 0.5
+    EnemyCommonSettings:
+      AttackDistance: 15
