@@ -9,14 +9,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Получить .alf файл
-        uses: game-ci/unity-activate@v2
-        id: activation
+      - name: Установить Unity
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ""
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          unityVersion: 2022.1.23f1
+          targetPlatform: Android
+          buildMethod: ""
         continue-on-error: true
 
-      - name: Сохранить .alf как артефакт
+      - name: Запросить .alf файл напрямую
+        run: |
+          /opt/unity/editors/2022.1.23f1/Editor/Unity \
+            -batchmode \
+            -createManualActivationFile \
+            -logFile /dev/stdout || true
+          ls -la *.alf 2>/dev/null || echo "No .alf found, checking home..."
+          find / -name "*.alf" 2>/dev/null | head -5
+
+      - name: Сохранить .alf
         uses: actions/upload-artifact@v4
         with:
           name: unity-license-request
-          path: "*.alf"
+          path: "**/*.alf"
           if-no-files-found: warn
