@@ -1,0 +1,11 @@
+ExportedProject/Library/
+ExportedProject/Temp/
+ExportedProject/Builds/
+ExportedProject/Logs/
+ExportedProject/obj/
+ExportedProject/UserSettings/
+Builds/
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
