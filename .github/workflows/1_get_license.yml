@@ -1,0 +1,21 @@
+name: 1 — Получить лицензию Unity
+
+on:
+  workflow_dispatch:
+
+jobs:
+  get-license:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Запросить файл лицензии (.alf)
+        uses: game-ci/unity-request-activation-file@v2
+        with:
+          unityVersion: 2022.1.23f1
+
+      - name: Сохранить .alf как артефакт
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-license-request
+          path: "*.alf"
