@@ -26,9 +26,9 @@ jobs:
       - name: Собрать APK
         uses: game-ci/unity-builder@v4
         env:
-          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
           UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
           UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
         with:
           unityVersion: 2022.1.23f1
           projectPath: ExportedProject
@@ -36,6 +36,7 @@ jobs:
           androidExportType: androidPackage
           buildName: TimeStop1
           buildsPath: Builds
+          allowDirtyBuild: true
 
       - name: Загрузить APK
         uses: actions/upload-artifact@v4
