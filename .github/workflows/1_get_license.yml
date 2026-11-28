@@ -9,15 +9,35 @@ jobs:
     container:
       image: unityci/editor:ubuntu-2022.1.23f1-android-3
     steps:
-      - name: Создать .alf файл
+      - name: Активировать Unity Personal и сохранить .ulf
+        env:
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
         run: |
+          # Создать .alf
           unity-editor -batchmode -createManualActivationFile -logFile /dev/stdout || true
-          ls -la *.alf 2>/dev/null || echo "alf not in current dir"
-          find / -name "*.alf" 2>/dev/null | head -10
+          ALF=$(find / -name "*.alf" 2>/dev/null | head -1)
+          echo "ALF: $ALF"
+          cat "$ALF"
 
-      - name: Сохранить .alf
+          # Активировать через Unity License Server API
+          RESP=$(curl -s -X POST "https://license.unity3d.com/update" \
+            -H "Content-Type: application/xml" \
+            --data-binary @"$ALF")
+          echo "Response: $RESP"
+          echo "$RESP" > Unity_v2022.x.ulf
+          cat Unity_v2022.x.ulf | head -3
+
+      - name: Сохранить .ulf
         uses: actions/upload-artifact@v4
         with:
-          name: unity-license-request
+          name: unity-license-ulf
+          path: "Unity_v2022.x.ulf"
+          if-no-files-found: warn
+
+      - name: Сохранить .alf тоже
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-license-alf
           path: "**/*.alf"
           if-no-files-found: warn
