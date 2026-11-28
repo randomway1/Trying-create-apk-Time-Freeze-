@@ -9,26 +9,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Установить Unity
-        uses: game-ci/unity-builder@v4
-        env:
-          UNITY_LICENSE: ""
-          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
-          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
-        with:
-          unityVersion: 2022.1.23f1
-          targetPlatform: Android
-          buildMethod: ""
-        continue-on-error: true
-
-      - name: Запросить .alf файл напрямую
+      - name: Получить .alf файл
         run: |
-          /opt/unity/editors/2022.1.23f1/Editor/Unity \
-            -batchmode \
-            -createManualActivationFile \
-            -logFile /dev/stdout || true
-          ls -la *.alf 2>/dev/null || echo "No .alf found, checking home..."
-          find / -name "*.alf" 2>/dev/null | head -5
+          docker run --rm \
+            -e UNITY_EMAIL="${{ secrets.UNITY_EMAIL }}" \
+            -e UNITY_PASSWORD="${{ secrets.UNITY_PASSWORD }}" \
+            -v $(pwd):/workspace \
+            unityci/editor:ubuntu-2022.1.23f1-android-3 \
+            unity-editor -batchmode -createManualActivationFile -logFile /dev/stdout || true
+          find . -name "*.alf" | head -5
 
       - name: Сохранить .alf
         uses: actions/upload-artifact@v4
