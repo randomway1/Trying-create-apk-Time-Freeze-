@@ -6,19 +6,18 @@ on:
 jobs:
   get-license:
     runs-on: ubuntu-latest
+    container:
+      image: unityci/editor:ubuntu-2022.1.23f1-android-3
     steps:
-      - uses: actions/checkout@v4
+      - name: Создать .alf файл
+        run: |
+          unity-editor -batchmode -createManualActivationFile -logFile /dev/stdout || true
+          ls -la *.alf 2>/dev/null || echo "alf not in current dir"
+          find / -name "*.alf" 2>/dev/null | head -10
 
-      - name: Получить лицензию Unity (Personal)
-        uses: game-ci/unity-activate@v2
-        env:
-          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
-          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
-          UNITY_SERIAL: ""
-
-      - name: Сохранить лицензию как артефакт
+      - name: Сохранить .alf
         uses: actions/upload-artifact@v4
         with:
-          name: unity-license
-          path: /root/.local/share/unity3d/Unity/Unity_lic.ulf
+          name: unity-license-request
+          path: "**/*.alf"
           if-no-files-found: warn
