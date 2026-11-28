@@ -9,19 +9,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Получить .alf файл
-        run: |
-          docker run --rm \
-            -e UNITY_EMAIL="${{ secrets.UNITY_EMAIL }}" \
-            -e UNITY_PASSWORD="${{ secrets.UNITY_PASSWORD }}" \
-            -v $(pwd):/workspace \
-            unityci/editor:ubuntu-2022.1.23f1-android-3 \
-            unity-editor -batchmode -createManualActivationFile -logFile /dev/stdout || true
-          find . -name "*.alf" | head -5
+      - name: Получить лицензию Unity (Personal)
+        uses: game-ci/unity-activate@v2
+        env:
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ""
 
-      - name: Сохранить .alf
+      - name: Сохранить лицензию как артефакт
         uses: actions/upload-artifact@v4
         with:
-          name: unity-license-request
-          path: "**/*.alf"
+          name: unity-license
+          path: /root/.local/share/unity3d/Unity/Unity_lic.ulf
           if-no-files-found: warn
